@@ -18,11 +18,11 @@
 </pre>
 5. Draw a grid layout for your homepage using the rose as sections
 
-Begin coding your grid layout using the div tags and then customizing them using semantics tags such as header footer article
+6. Begin coding your grid layout using the div tags and then customizing them using semantics tags such as header footer article
 
-Return to ad The Columns for each section and then begin to customize your site
+7. Return to ad The Columns for each section and then begin to customize your site
 
-Once you have completed your work upload everything to add up and get up
+8. Once you have completed your work upload everything to add up and get up
 
-ADDITIONAL RESOURCES:
+#####ADDITIONAL RESOURCES:
 [Foundation Coding Resource](http://foundation.zurb.com/sites/resources.html)
