@@ -6,15 +6,15 @@
 
 4. Set up a folder for stylesheets, images, fonts, labs and projects
 home
-  |- index.html
-  |- stylesheets
-          |- foundation.css
-          |- fonts.css
-          |- main.css
-  |- fonts
-          |- superfont.ttf
-  |-images
-          |- me.jpg
+`  |- index.html`
+  `|- stylesheets`
+          `|- foundation.css`
+          `|- fonts.css`
+          `|- main.css`
+  `|- fonts`
+          `|- superfont.ttf`
+  `|-images`
+          `|- me.jpg`
 
 5. Draw a grid layout for your homepage using the rose as sections
 
