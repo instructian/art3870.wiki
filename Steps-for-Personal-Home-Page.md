@@ -17,14 +17,14 @@
             |- me.jpg
 </pre>
 5. Draw a grid layout for your homepage using the **\<div class="row">** tag to create sections 
-
-|Landing Page|
-|----------|
-|Get Attention!|
+<pre>
+|Landing Page         |
+|---------------------|
+|Get Attention!       |
 |USER: Is this for me?|
-|USER: Does it work?|
-|USER: What is it?|
-
+|USER: Does it work?  |
+|USER: What is it?    |
+</pre>
 6. Begin coding your grid layout using the div tags and then customizing them using semantics tags such as header footer article
 
 7. Return to ad The Columns for each section and then begin to customize your site
