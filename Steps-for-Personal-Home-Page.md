@@ -5,17 +5,17 @@
 3. Configure your master stylesheet with the @import command (HTML BOOK pgs. 395)
 
 4. Set up a folder for stylesheets, images, fonts, labs and projects
-home
-`  |- index.html`
-  `|- stylesheets`
-          `|- foundation.css`
-          `|- fonts.css`
-          `|- main.css`
-  `|- fonts`
-          `|- superfont.ttf`
-  `|-images`
-          `|- me.jpg`
-
+<pre>home
+     |- index.html
+     |- stylesheets
+            |- foundation.css
+            |- fonts.css
+            |- main.css
+      |- fonts
+            |- superfont.ttf
+      |-images
+            |- me.jpg
+</pre>
 5. Draw a grid layout for your homepage using the rose as sections
 
 Begin coding your grid layout using the div tags and then customizing them using semantics tags such as header footer article
