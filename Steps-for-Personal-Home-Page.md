@@ -26,7 +26,18 @@
 |USER: What is it?    |
 </pre>
 6. Begin coding your grid layout using the div tags and then customizing them using semantics tags such as header footer article
-
+<pre>
+<div class="row">
+  <div class="small-2 large-4 columns">...</div>
+  <div class="small-4 large-4 columns">...</div>
+  <div class="small-6 large-4 columns">...</div>
+</div>
+<div class="row">
+  <div class="large-3 columns">...</div>
+  <div class="large-6 columns">...</div>
+  <div class="large-3 columns">...</div>
+</div>
+</pre>
 7. Return to ad The Columns for each section and then begin to customize your site
 
 8. Once you have completed your work upload everything to add up and get up
