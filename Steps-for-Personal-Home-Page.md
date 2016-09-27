@@ -16,7 +16,7 @@
       |-images
             |- me.jpg
 </pre>
-5. Draw a grid layout for your homepage using the rose as sections
+5. Draw a grid layout for your homepage using the \<div class="row"> tag to create sections
 
 6. Begin coding your grid layout using the div tags and then customizing them using semantics tags such as header footer article
 
