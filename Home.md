@@ -1,2 +1,3 @@
 Welcome to the art3870 wiki!
-[[Link Text|WikiLink]]
+
+[[Grids for Web Designers|Grids for Web Designers]]
