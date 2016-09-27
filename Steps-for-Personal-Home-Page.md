@@ -16,7 +16,14 @@
       |-images
             |- me.jpg
 </pre>
-5. Draw a grid layout for your homepage using the \<div class="row"> tag to create sections
+5. Draw a grid layout for your homepage using the **\<div class="row">** tag to create sections 
+
+|Landing Page|
+|----------|
+|Get Attention!|
+|USER: Is this for me?|
+|USER: Does it work?|
+|USER: What is it?|
 
 6. Begin coding your grid layout using the div tags and then customizing them using semantics tags such as header footer article
 
