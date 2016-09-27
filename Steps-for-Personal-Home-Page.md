@@ -41,9 +41,9 @@
 
 Check out this documentation for **[CONTENT SECTIONING](https://developer.mozilla.org/en-US/docs/Web/HTML/Element#Content_sectioning)**
 
-7. Return to ad The Columns for each section and then begin to customize your site
+7. Now customize your site using CSS based on your design.
 
-8. Once you have completed your work upload everything to add up and get up
+8. Once you have completed your work upload everything to ada.csueastbay.edu and github.com
 
 #####ADDITIONAL RESOURCES:
 [Foundation Coding Resource](http://foundation.zurb.com/sites/resources.html)
