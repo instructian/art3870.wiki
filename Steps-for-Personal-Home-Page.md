@@ -38,6 +38,9 @@
   \<div class="large-3 columns">...\</div>
 \</div>
 </pre>
+
+Check out this documentation for **[CONTENT SECTIONING](https://developer.mozilla.org/en-US/docs/Web/HTML/Element#Content_sectioning)**
+
 7. Return to ad The Columns for each section and then begin to customize your site
 
 8. Once you have completed your work upload everything to add up and get up
