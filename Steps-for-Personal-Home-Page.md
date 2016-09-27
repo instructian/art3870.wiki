@@ -25,7 +25,7 @@
 |USER: Does it work?  |
 |USER: What is it?    |
 </pre>
-6. Begin coding your grid layout using \<div> tags 
+6. Begin coding your grid layout using \<div> tags  - The documentation is here http://foundation.zurb.com/sites/docs/flex-grid.html
 <pre>
 \<div class="row">
   \<div class="small-2 large-4 columns">...\</div>
