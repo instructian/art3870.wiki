@@ -25,7 +25,7 @@
 |USER: Does it work?  |
 |USER: What is it?    |
 </pre>
-6. Begin coding your grid layout using the div tags and then customizing them using semantics tags such as header footer article
+6. Begin coding your grid layout using \<div> tags 
 <pre>
 \<div class="row">
   \<div class="small-2 large-4 columns">...\</div>
@@ -38,8 +38,7 @@
   \<div class="large-3 columns">...\</div>
 \</div>
 </pre>
-
-Check out this documentation for **[CONTENT SECTIONING](https://developer.mozilla.org/en-US/docs/Web/HTML/Element#Content_sectioning)**
+7. Change the \<div> tags to more semantics tags such as \<header> \<footer> and \<article> to optimize your SEO (HTML BOOK pgs. 479-486) and [HTML5 outline](https://developer.mozilla.org/en-US/docs/Web/Guide/HTML/Using_HTML_sections_and_outlines) . Check out this documentation for **[Content Sectioning](https://developer.mozilla.org/en-US/docs/Web/HTML/Element#Content_sectioning)**
 
 7. Now customize your site using CSS based on your design.
 
