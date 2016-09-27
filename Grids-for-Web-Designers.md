@@ -10,4 +10,4 @@
 
 [Cyan and Gray grids for sketching](http://konigi.com/tools/graph-paper/)
 
-{[the Grid System](http://www.thegridsystem.org/)
+[the Grid System](http://www.thegridsystem.org/)
