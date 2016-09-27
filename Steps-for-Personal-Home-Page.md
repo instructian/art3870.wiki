@@ -1,0 +1,28 @@
+1. Download the [FLEXGRID VERSION](http://foundation.zurb.com/sites/download.html/#customizeFoundation) Foundation and the Zurb font.
+
+2. Select and download a custom font and converted using [the web font generator](https://www.fontsquirrel.com/tools/webfont-generator) at Font Squirrel and include in your page (HTML BOOK pgs. 277-278)
+
+3. Configure your master stylesheet with the @import command (HTML BOOK pgs. 395)
+
+4. Set up a folder for stylesheets, images, fonts, labs and projects
+home
+  |- index.html
+  |- stylesheets
+          |- foundation.css
+          |- fonts.css
+          |- main.css
+  |- fonts
+          |- superfont.ttf
+  |-images
+          |- me.jpg
+
+5. Draw a grid layout for your homepage using the rose as sections
+
+Begin coding your grid layout using the div tags and then customizing them using semantics tags such as header footer article
+
+Return to ad The Columns for each section and then begin to customize your site
+
+Once you have completed your work upload everything to add up and get up
+
+ADDITIONAL RESOURCES:
+[Foundation Coding Resource](http://foundation.zurb.com/sites/resources.html)
