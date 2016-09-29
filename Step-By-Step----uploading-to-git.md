@@ -1,9 +1,9 @@
 ### Initialize a new repository
-    1. go to the web and on github.com (the plus symbol next to your profile icon top right corner)
-    2. give it a name
-    3. make it public
-    4. initialize with a README
-    5. set the MIT licence
+  1. go to the web and on github.com (the plus symbol next to your profile icon top right corner)
+  2. give it a name
+  3. make it public
+  4. initialize with a README
+  5. set the MIT licence
 
 **NOTE:** You can always drag and drop to an existing repository from your desktop or use the github app which you download to your personal computer.
 
