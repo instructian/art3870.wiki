@@ -1,12 +1,13 @@
-1.  Initialize a new repository on github (the plus symbol next to your profile icon top right corner)
-    1. give it a name
-    2. make it public
-    3. initialize with a README
-    4. set the MIT licence
+### Initialize a new repository
+    1. go to the web and on github.com (the plus symbol next to your profile icon top right corner)
+    2. give it a name
+    3. make it public
+    4. initialize with a README
+    5. set the MIT licence
 
 **NOTE:** You can always drag and drop to an existing repository from your desktop or use the github app which you download to your personal computer.
 
-#####cloning your repo for the first time:
+### Cloning your repo for the first time:
      
   1. open the terminal on OSX by typing Command + Spacebar  and searching for the terminal
   2. type the words **git** and hit return - install the commandline tools 
@@ -17,7 +18,7 @@ appear like this **cd /Users/artinstructor/Desktop/art3870-pollock** then hit re
   6. Clone the repository by typing **git clone https://github.com/instructian/art3870.git**
   7. type git config --global push.default matching
 
-#### Uploading to Github using the terminal
+### Uploading to Github using the terminal
 
   1. open the terminal on OSX by typing Command + Spacebar  and searching for the terminal
   2. type the letters cd in the terminal and drag the folder into the terminal - you should see the path to the folder 
